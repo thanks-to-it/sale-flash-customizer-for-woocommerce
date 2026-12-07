@@ -2,8 +2,9 @@
 Contributors: algoritmika, thankstoit, anbinder, karzin
 Tags: woocommerce, sale, flash, sale flash, woo commerce
 Requires at least: 4.4
-Tested up to: 6.8
-Stable tag: 2.0.0
+Tested up to: 7.1
+Requires PHP: 7.4
+Stable tag: 2.1.0
 License: GNU General Public License v3.0
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
@@ -76,6 +77,12 @@ Use the `[alg_wc_sfc_translate]` shortcode to translate your sales messages, cat
 3. Start by visiting plugin settings at "WooCommerce > Settings > Sale Flash Customizer".
 
 == Changelog ==
+
+= 2.1.0 - 07/12/2026 =
+* Dev - Coding standards improved.
+* WC tested up to: 11.3.
+* Tested up to: 7.1.
+* Requires PHP: 7.4.
 
 = 2.0.0 - 23/05/2025 =
 * Fix - Translations - Text domain fixed.
